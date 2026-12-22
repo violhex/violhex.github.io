@@ -1,0 +1,13 @@
+{%- comment -%} Lists every source cited above it. Put it last in a post. {%- endcomment -%}
+{%- assign cite_list = cite_keys | default: "" | split: "," -%}
+{%- if cite_list.size > 0 -%}
+<section class="references">
+<h2 id="sources">Sources</h2>
+<ol>
+{%- for key in cite_list -%}
+{%- assign source = site.data.sources[key] %}
+<li id="ref-{{ key }}">{{ source.author | escape }}, <a href="{{ source.url | escape }}">{{ source.title | escape }}</a>.{% if source.venue %} {{ source.venue | escape }},{% endif %} {{ source.year }}.</li>
+{%- endfor %}
+</ol>
+</section>
+{%- endif -%}

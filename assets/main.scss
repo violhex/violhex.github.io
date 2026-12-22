@@ -1,0 +1,105 @@
+---
+# Front matter is required for Jekyll to compile this file.
+---
+
+@font-face {
+  font-family: "New York";
+  src: url("fonts/NewYork.woff2") format("woff2");
+  font-weight: 400 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "New York";
+  src: url("fonts/NewYorkItalic.woff2") format("woff2");
+  font-weight: 400 1000;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SF Mono";
+  src: url("fonts/SF-Mono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+$mono-font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+
+// Minima settings, overridden before the import.
+$base-font-family: "New York", ui-serif, Georgia, serif;
+$base-font-size:   18px;
+$base-line-height: 1.6;
+$content-width:    720px;
+$text-color:       #1a1a1a;
+$background-color: #fafaf8;
+$brand-color:      #1a1a1a;
+$grey-color:       #6b6b6b;
+$grey-color-light: #dcdcd8;
+
+@import "minima";
+
+pre,
+code {
+  font-family: $mono-font-family;
+  font-size: 15px;
+  background-color: #f1f1ed;
+  border-color: $grey-color-light;
+}
+
+.highlighter-rouge .highlight {
+  background-color: #f1f1ed;
+}
+
+.post-content a,
+.rss-subscribe a {
+  text-decoration: underline;
+  text-decoration-color: $grey-color;
+  text-underline-offset: 0.15em;
+
+  &:hover {
+    text-decoration-color: $text-color;
+  }
+}
+
+.post-content table {
+  font-variant-numeric: tabular-nums;
+}
+
+.cite {
+  font-size: 0.7em;
+  line-height: 0;
+
+  a {
+    text-decoration: none;
+  }
+}
+
+.references {
+  margin-top: $spacing-unit * 1.5;
+  padding-top: $spacing-unit;
+  border-top: 1px solid $grey-color-light;
+  font-size: 16px;
+
+  li:target {
+    background-color: $grey-color-light;
+  }
+}
+
+.lockup {
+  display: inline-flex;
+  align-items: center;
+  margin-top: $spacing-unit / 2;
+  color: $text-color;
+  font-family: $mono-font-family;
+  font-size: 14px;
+
+  &:visited {
+    color: $text-color;
+  }
+
+  img {
+    margin-right: 10px;
+  }
+}

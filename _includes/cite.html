@@ -1,0 +1,18 @@
+{%- comment -%}
+  Usage: see README.md. Keys live in _data/sources.yml.
+  Numbers follow the order sources are first cited. cite_keys is shared with references.html.
+{%- endcomment -%}
+{%- if site.data.sources[include.key] -%}
+  {%- assign cite_list = cite_keys | default: "" | split: "," -%}
+  {%- assign cite_number = 0 -%}
+  {%- for cited in cite_list -%}
+    {%- if cited == include.key -%}{%- assign cite_number = forloop.index -%}{%- endif -%}
+  {%- endfor -%}
+  {%- if cite_number == 0 -%}
+    {%- assign cite_number = cite_list.size | plus: 1 -%}
+    {%- assign cite_keys = cite_keys | append: include.key | append: "," -%}
+  {%- endif -%}
+  <sup class="cite"><a href="#ref-{{ include.key }}">&#91;{{ cite_number }}&#93;</a></sup>
+{%- else -%}
+  <strong>&#91;missing source: {{ include.key }}&#93;</strong>
+{%- endif -%}

@@ -1,0 +1,32 @@
+name: prose
+
+on:
+  push:
+    branches: [main]
+    paths: ["_posts/**", ".vale.ini", ".vale/**", ".github/workflows/prose.yml"]
+  pull_request:
+    paths: ["_posts/**", ".vale.ini", ".vale/**", ".github/workflows/prose.yml"]
+
+permissions:
+  contents: read
+  checks: write
+
+# Reports only. The site still publishes if this finds something.
+jobs:
+  spelling:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: crate-ci/typos@v1.53.0
+        with:
+          files: _posts
+
+  word-choice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: errata-ai/vale-action@v3.0.1
+        with:
+          files: _posts
+          reporter: github-check
+          filter_mode: nofilter
