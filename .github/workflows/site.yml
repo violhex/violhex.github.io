@@ -1,0 +1,23 @@
+name: site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+# Builds the site the way GitHub Pages does, then fails on images, links or
+# scripts that point at a file that isn't there. Pages still publishes.
+jobs:
+  broken-files:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/jekyll-build-pages@v1
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+      - run: gem install --no-document html-proofer -v 5.2.3
+      - run: htmlproofer --disable-external ./_site
