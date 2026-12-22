@@ -6,6 +6,14 @@ description: >-
 baseurl: ""
 url: "https://violhex.github.io"
 
+# Icon links in the footer. Minima also knows twitter_username,
+# linkedin_username, youtube_username, instagram_username and mastodon.
+github_username: violhex
+rss: "rss"
+
 theme: minima
 plugins:
   - jekyll-feed
+
+exclude:
+  - README.md

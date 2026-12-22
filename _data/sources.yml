@@ -1,0 +1,32 @@
+# Every source, one entry per key, like a .bib file.
+#
+#   key:                      # what you type in the cite tag
+#     author: "Last et al."
+#     title: "Title"
+#     venue: "arXiv:0000.00000"   # optional
+#     year: 2026
+#     url: "https://..."
+#
+# Cite:            {% include cite.html key="key" %}
+# List at the end: {% include references.html %}
+
+ijepa:
+  author: "Assran et al."
+  title: "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture"
+  venue: "arXiv:2301.08243"
+  year: 2023
+  url: "https://arxiv.org/abs/2301.08243"
+
+lejepa:
+  author: "Balestriero and LeCun"
+  title: "LeJEPA: Provable and Scalable Self-Supervised Learning Without the Heuristics"
+  venue: "arXiv:2511.08544"
+  year: 2025
+  url: "https://arxiv.org/abs/2511.08544"
+
+vjepa:
+  author: "Bardes et al."
+  title: "Revisiting Feature Prediction for Learning Visual Representations from Video"
+  venue: "arXiv:2404.08471"
+  year: 2024
+  url: "https://arxiv.org/abs/2404.08471"
