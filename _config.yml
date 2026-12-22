@@ -1,10 +1,11 @@
 title: "its so over"
 author:
-    name: "vio"
+  name: "vio"
 description: >-
-    a (likely placeholder) platform for me to talk about random shit
+  a (likely placeholder) platform for me to talk about random shit
 baseurl: ""
-url: "https://violhex.github.io
+url: "https://violhex.github.io"
+
 theme: minima
 plugins:
-    - jekyll-feed
+  - jekyll-feed
