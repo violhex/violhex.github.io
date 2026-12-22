@@ -14,6 +14,18 @@ Some claim.{% include cite.html key="ijepa" %}
 
 Numbers and the list are generated. A key that doesn't exist shows up in the post as "missing source".
 
+## Images
+
+Put the file in `assets/`, then start the path with a slash and keep the extension:
+
+```markdown
+![What it shows](/assets/screenshot.png)
+```
+
+`../assets/` doesn't work, because posts are served from `/2026/12/22/`. Each push builds the
+site and fails the `site` check under the Actions tab if an image or internal link is missing.
+It doesn't stop the post from publishing.
+
 ## Spelling and word choice
 
 ```powershell
