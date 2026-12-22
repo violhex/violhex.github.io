@@ -10,6 +10,13 @@
 # Cite:            {% include cite.html key="key" %}
 # List at the end: {% include references.html %}
 
+jepalib:
+  author: "Violhex"
+  title: "jepalib"
+  venue: "github"
+  year: 2026
+  url: "https://github.com/violhex/jepalib"
+
 ijepa:
   author: "Assran et al."
   title: "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture"
